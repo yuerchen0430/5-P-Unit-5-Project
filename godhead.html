@@ -19,9 +19,37 @@ Select TWO Additional Features to Add
 <head>
   <title>75 years after Death Cure</title>
   <meta charset="utf-8">
-  <style>
-    img {
-  width:200px;
+   <style> 
+  @keyframes myAnimation {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.animated-element {
+  animation-name: myAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: none;
+  animation-play-state: running;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-element {
+    animation: none;
+  }
+}
+
+  img {
+  width:300px;
    margin: 20px;
   margin-left: -20px;
 }
@@ -42,11 +70,14 @@ li {
 li a {
   text-decoration: none;
 }
+
 #names {
  list-style-type: none;
 padding-top: 10px;
 overflow:hidden;
 margin: auto;
+justify-content: center;
+background-color: rgb(255, 245, 232);
 }
 
 #cutter {
@@ -73,16 +104,21 @@ padding-bottom: 10px;
 
 #box {
   background-color:rgb(228, 201, 167);
-  width: 600px;
-  margin: auto
+  width: 1000px;
+  margin: auto;
+  padding: 20px;
+  padding-top: 0;
+}
+
+#tmc {}
+
+#pic {
+  display: flex;
+  padding: 10px;
 }
   </style>
 </head>
-
-
-
-  <body>
-
+<body>
 
 <div id="box">
 <div id="names">
@@ -92,12 +128,13 @@ padding-bottom: 10px;
   <li><a href="glade.html"><span id="glade">The Infinite Glade</span></a></li> 
 </ul>
 </div> 
-<img src="https://m.media-amazon.com/images/I/81RgJUhmXiL._AC_UF1000,1000_QL80_.jpg">
-<p></p>
- </div>
-
-
+<div id="pic">
+  <img class="animated-element" src="https://m.media-amazon.com/images/I/81T5t7xD26L._AC_UF1000,1000_QL80_.jpg">
+<p> The second book to the series follows the Islanders, Minho, Roxy, and Letties crowd after they had met at the river, now sharing a goal of going to Alaska to join and learn more about the Godhead, in the process getting chased down by the Reminant Nation (Minho's faction) For Minho's betrayl as the Godhead was meant to be their enemy. While this happens Alexandria, one of the three Gods, is in the process of assuming the powers of the other two Gods, killing them to be their one and only. The book ending with <br>
 
  
+
+</div>
+ </div>
 </body>
 </html>

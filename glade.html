@@ -19,9 +19,37 @@ Select TWO Additional Features to Add
 <head>
   <title>75 years after Death Cure</title>
   <meta charset="utf-8">
-  <style>
-    img {
-  width:200px;
+   <style> 
+  @keyframes myAnimation {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.animated-element {
+  animation-name: myAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: none;
+  animation-play-state: running;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-element {
+    animation: none;
+  }
+}
+
+  img {
+  width:300px;
    margin: 20px;
   margin-left: -20px;
 }
@@ -42,11 +70,14 @@ li {
 li a {
   text-decoration: none;
 }
+
 #names {
  list-style-type: none;
 padding-top: 10px;
 overflow:hidden;
 margin: auto;
+justify-content: center;
+background-color: rgb(255, 245, 232);
 }
 
 #cutter {
@@ -73,8 +104,17 @@ padding-bottom: 10px;
 
 #box {
   background-color:rgb(228, 201, 167);
-  width: 600px;
-  margin: auto
+  width: 1000px;
+  margin: auto;
+  padding: 20px;
+  padding-top: 0;
+}
+
+#tmc {}
+
+#pic {
+  display: flex;
+  padding: 10px;
 }
   </style>
 </head>
@@ -88,10 +128,10 @@ padding-bottom: 10px;
   <li><a href="glade.html"><span id="glade">The Infinite Glade</span></a></li> 
 </ul>
 </div> 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWtm2lOOI8C69iFRFZ-kqG39gIaTFz3Uk-Gh2KiIy1R97lGIBH4fn0EI4TgN6kcNwAbgONfO_l91I0Z0CCKoDy7Gu-KkZGJKSywnKueA&s=10">
-<p></p>
+<div id="pic">
+  <img class="animated-element" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWtm2lOOI8C69iFRFZ-kqG39gIaTFz3Uk-Gh2KiIy1R97lGIBH4fn0EI4TgN6kcNwAbgONfO_l91I0Z0CCKoDy7Gu-KkZGJKSywnKueA&s=10">
+<p> No information available as I havent gotten to this book because i'm trying to re-read the other two before I touch this one, I'm very sentimental beacuse this is my favorite book series since middle school and i'm trying to draw out the end ok? ok.</p>
+</div>
  </div>
-
- 
 </body>
 </html>
